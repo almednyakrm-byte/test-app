@@ -1,0 +1,17 @@
+{
+  "project_name": "Test App",
+  "project_type": "crm",
+  "modules": [
+    "users",
+    "products"
+  ],
+  "pages": [
+    "index",
+    "login"
+  ],
+  "permissions": {
+    "guest": [
+      "login"
+    ]
+  }
+}
